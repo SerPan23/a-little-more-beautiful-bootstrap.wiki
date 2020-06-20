@@ -1,2 +1,2 @@
-[animated-bootstrap-hamburger](https://github.com/SerPan23/a-little-more-beautiful-bootstrap/wiki/animated-bootstrap-hamburger)
+[animated-bootstrap-hamburger](https://github.com/SerPan23/a-little-more-beautiful-bootstrap/wiki/animated-bootstrap-hamburger) \n
 [Carousel overlay](https://github.com/SerPan23/a-little-more-beautiful-bootstrap/wiki/Carousel-overlay)
